@@ -1,2 +1,2 @@
-
-# Welcome to the fujion.github.io wiki!
+![](https://fujion.github.io/images/SmallLogo.png)
+# Welcome to the Fujion Framework wiki!
